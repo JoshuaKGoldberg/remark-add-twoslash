@@ -3,7 +3,7 @@ jobs:
     if: ${{ !endsWith(github.actor, '[bot]') }}
     runs-on: ubuntu-latest
     steps:
-      - uses: JoshuaKGoldberg/octoguide@0.11.1
+      - uses: JoshuaKGoldberg/octoguide@57a4b52f285ecbca1504f8449feb03a7674df975 # 0.33.4
         with:
           config: strict
           github-token: ${{ secrets.GITHUB_TOKEN }}
